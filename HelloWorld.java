@@ -1,5 +1,6 @@
 public class HelloWorld {
     public static void main(String[] args) {
         System.out.println("Привет, мир! Hello, Kirill!");
+        System.out.println("This is the main branch!");
     }
 }
