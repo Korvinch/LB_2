@@ -1,2 +1,2 @@
 app.name=LB_2
-greeting=Добро пожаловать!
+greeting=Добро пожаловать в LB_2!
