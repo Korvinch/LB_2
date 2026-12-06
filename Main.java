@@ -4,5 +4,6 @@ public class Main {
         Calculator.demo();
         Palindrome.demo();
         Factorial.demo();
+        GuessNumber.demo();
     }
 }
