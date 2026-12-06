@@ -5,5 +5,6 @@ public class Main {
         Palindrome.demo();
         Factorial.demo();
         GuessNumber.demo();
+        SumToN.demo();
     }
 }
