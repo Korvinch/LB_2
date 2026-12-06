@@ -3,5 +3,6 @@ public class Main {
         System.out.println("=== Демонстрация задач LB_2 ===");
         Calculator.demo();
         Palindrome.demo();
+        Factorial.demo();
     }
 }
