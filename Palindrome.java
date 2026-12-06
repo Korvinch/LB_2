@@ -1,7 +1,8 @@
 public class Palindrome {
     public static boolean isPalindrome(String s) {
-        String reversed = new StringBuilder(s).reverse().toString();
-        return s.equals(reversed);
+        String normalized = s.replaceAll("[^\\p{L}]", "").toLowerCase();
+        String reversed = new StringBuilder(normalized).reverse().toString();
+        return normalized.equals(reversed);
     }
 
     public static void demo() {
