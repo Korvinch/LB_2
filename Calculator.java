@@ -12,7 +12,7 @@ public class Calculator {
     }
 
     public static int divide(int a, int b) {
-        return a / b;
+        return a * b; // ОШИБКА: вместо деления выполняется умножение
     }
 
     public static void demo() {
